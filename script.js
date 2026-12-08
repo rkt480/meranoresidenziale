@@ -27,55 +27,55 @@ const galleries={
   ],
   "lazer": [
     [
-      "ÁREA COMUNS/0V5A4778.jpg",
+      "ÁREA COMUNS/0V5A4778.jpg",
       "Áreas comuns — foto 1"
     ],
     [
-      "ÁREA COMUNS/0V5A4783.jpg",
+      "ÁREA COMUNS/0V5A4783.jpg",
       "Áreas comuns — foto 2"
     ],
     [
-      "ÁREA COMUNS/0V5A4787.jpg",
+      "ÁREA COMUNS/0V5A4787.jpg",
       "Áreas comuns — foto 3"
     ],
     [
-      "ÁREA COMUNS/0V5A4793.jpg",
+      "ÁREA COMUNS/0V5A4793.jpg",
       "Áreas comuns — foto 4"
     ],
     [
-      "ÁREA COMUNS/0V5A4796.jpg",
+      "ÁREA COMUNS/0V5A4796.jpg",
       "Áreas comuns — foto 5"
     ],
     [
-      "ÁREA COMUNS/0V5A4798.jpg",
+      "ÁREA COMUNS/0V5A4798.jpg",
       "Áreas comuns — foto 6"
     ],
     [
-      "ÁREA COMUNS/0V5A4802.jpg",
+      "ÁREA COMUNS/0V5A4802.jpg",
       "Áreas comuns — foto 7"
     ],
     [
-      "ÁREA COMUNS/0V5A4805.jpg",
+      "ÁREA COMUNS/0V5A4805.jpg",
       "Áreas comuns — foto 8"
     ],
     [
-      "ÁREA COMUNS/0V5A4806.jpg",
+      "ÁREA COMUNS/0V5A4806.jpg",
       "Áreas comuns — foto 9"
     ],
     [
-      "ÁREA COMUNS/0V5A4808.jpg",
+      "ÁREA COMUNS/0V5A4808.jpg",
       "Áreas comuns — foto 10"
     ],
     [
-      "ÁREA COMUNS/0V5A4811.jpg",
+      "ÁREA COMUNS/0V5A4811.jpg",
       "Áreas comuns — foto 11"
     ],
     [
-      "ÁREA COMUNS/0V5A4813.jpg",
+      "ÁREA COMUNS/0V5A4813.jpg",
       "Áreas comuns — foto 12"
     ],
     [
-      "ÁREA COMUNS/0V5A4815.jpg",
+      "ÁREA COMUNS/0V5A4815.jpg",
       "Áreas comuns — foto 13"
     ],
     [
