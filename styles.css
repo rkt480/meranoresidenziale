@@ -86,3 +86,13 @@ body{font-family:"Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif;font-wei
 .card>span{padding-inline:6px;line-height:1.15}.card-plans img{object-fit:contain;background:#f5f2eb}.lightbox img{max-width:100%;object-fit:contain}
 
 .lightbox{min-width:min(85vw,700px);min-height:200px}.lightbox[aria-busy="true"] img{opacity:.65}
+/* Evita zoom involuntário por toque duplo e ao focar campos no iOS. */
+html,body{touch-action:manipulation}
+button,a,input,select{touch-action:manipulation}
+.field input,.field select{font-size:16px}
+@media(max-width:620px){
+ .field{min-height:48px}
+ .field input,.field select{font-size:16px}
+ .selects{grid-template-columns:1fr;gap:0}
+ .selects .field{padding:0 14px;gap:12px}
+}
