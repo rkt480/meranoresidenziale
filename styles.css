@@ -82,3 +82,5 @@ body{font-family:"Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif;font-wei
 @keyframes cta-glow{0%,100%{box-shadow:0 0 0 0 #f8bd5c30}50%{box-shadow:0 0 0 5px #f8bd5c20,0 0 22px #f8bd5c44}}
 @keyframes cta-sheen{0%,28%{left:-45%}66%,100%{left:120%}}
 @media(prefers-reduced-motion:reduce){.submit,.submit::before{animation:none}.submit{transition:none}}
+
+.card>span{padding-inline:6px;line-height:1.15}.card-plans img{object-fit:contain;background:#f5f2eb}.lightbox img{max-width:100%;object-fit:contain}
