@@ -84,3 +84,5 @@ body{font-family:"Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif;font-wei
 @media(prefers-reduced-motion:reduce){.submit,.submit::before{animation:none}.submit{transition:none}}
 
 .card>span{padding-inline:6px;line-height:1.15}.card-plans img{object-fit:contain;background:#f5f2eb}.lightbox img{max-width:100%;object-fit:contain}
+
+.lightbox{min-width:min(85vw,700px);min-height:200px}.lightbox[aria-busy="true"] img{opacity:.65}
