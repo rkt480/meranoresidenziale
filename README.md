@@ -14,4 +14,4 @@ Plantas reúne os seis arquivos da pasta PLANTAS. Lazer e Áreas Comuns reúne a
 
 Após a API confirmar o cadastro (HTTP 2xx e `ok: true`), o formulário envia ao `window.dataLayer` o evento `generate_lead`, com `form_id: leadForm` e `lead_source: landing-page-mm-parana`. Não inclui dados pessoais. Erros e validações não disparam esse evento.
 
-No Google Tag Manager, use um acionador de Evento personalizado com o nome `generate_lead` para a tag de conversão. O container do GTM deve ser instalado separadamente.
+No Google Tag Manager, use um acionador de Evento personalizado com o nome `generate_lead` para a tag de conversão. O container `GTM-59RQRKFH` está instalado no `<head>` de `index.html`, com o `dataLayer` inicializado antes do carregamento assíncrono.
