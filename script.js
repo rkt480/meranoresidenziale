@@ -4,7 +4,6 @@ const photos=[
  ['WhatsApp Image 2025-06-06 at 11.56.27.jpeg','Ambiente integrado de estar e jantar'],
  ['WhatsApp Image 2025-06-06 at 11.55.40 (1).jpeg','Cozinha do apartamento decorado'],
  ['WhatsApp Image 2025-06-06 at 11.55.44 (1).jpeg','Suíte do apartamento decorado'],
- ['WhatsApp Image 2025-06-06 at 11.58.21.jpeg','Quarto do apartamento decorado'],
  ['WhatsApp Image 2025-06-06 at 11.55.41 (2).jpeg','Banheiro do apartamento decorado'],
  ['WhatsApp Image 2025-06-06 at 11.56.30.jpeg','Vista do apartamento'],
  ['assets/galeria/piscina-01.jpg','Piscina do empreendimento'],
