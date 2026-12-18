@@ -9,3 +9,9 @@ Antes de `script.js`, configure `window.MM_LEAD_ENDPOINT` com uma URL HTTPS que 
 ## Galerias
 
 Plantas reúne os seis arquivos da pasta PLANTAS. Lazer e Áreas Comuns reúne as 13 fotos da pasta de áreas comuns e as duas piscinas existentes. As listas de imagens ficam em script.js. O carrossel principal mantém dez fotos.
+
+## Rastreamento de cadastro
+
+Após a API confirmar o cadastro (HTTP 2xx e `ok: true`), o formulário envia ao `window.dataLayer` o evento `generate_lead`, com `form_id: leadForm` e `lead_source: landing-page-mm-parana`. Não inclui dados pessoais. Erros e validações não disparam esse evento.
+
+No Google Tag Manager, use um acionador de Evento personalizado com o nome `generate_lead` para a tag de conversão. O container do GTM deve ser instalado separadamente.
